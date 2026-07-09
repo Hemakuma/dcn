@@ -1,0 +1,26 @@
+site_name: DCN Training
+site_url: https://hemakuma.github.io/dcn/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - VXLAN Training:
+      - Overview: vxlan-training/overview.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
+  - codehilite
