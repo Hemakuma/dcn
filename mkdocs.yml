@@ -14,8 +14,10 @@ theme:
 
 nav:
   - Home: index.md
-  - VXLAN Training:
-      - Overview: vxlan-training/overview.md
+  - ACI:
+      - Overview: aci/overview.md
+  - VXLAN:
+    - Overview: vxlan/vxlan_overview.md
 
 markdown_extensions:
   - admonition
